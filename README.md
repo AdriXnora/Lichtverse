@@ -5,7 +5,7 @@ Aplicación web desarrollada con **Django** para catalogar, reseñar y llevar el
 > **Proyecto ABP – Tercero de Informática**
 > Asignatura: Programación y Base de Datos · Unidad Educativa Academia Naval Almirante Illingworth – Sección Femenina
 > Docente: Ing. Ernesto Robles · Año lectivo 2026 – 2027
-> **Integrante(s):** _(escribe aquí tu nombre y el de tu equipo)_
+> **Integrante(s):** Lisette Solis, Alisson Pinoargotty, Mateo Chelsea, Cedillo Nora, Zambrano Damarys, Aumala Domenika
 
 ---
 
@@ -167,36 +167,6 @@ erDiagram
         string estado
     }
 ```
-
----
-
-## 6. Instalación y ejecución
-
-```bash
-# 1. Clonar el repositorio
-git clone https://github.com/AdriXnora/lichtverse.git
-cd lichtverse
-
-# 2. Crear y activar entorno virtual
-python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # Linux / macOS
-
-# 3. Instalar dependencias
-pip install -r requirements.txt
-
-# 4. Aplicar migraciones
-python manage.py migrate
-
-# 5. Crear superusuario
-python manage.py createsuperuser
-
-# 6. Ejecutar el servidor
-python manage.py runserver
-```
-
-Abrir en el navegador: <http://127.0.0.1:8000/>
-
 ---
 
 ## 7. Tecnologías
@@ -208,7 +178,3 @@ Abrir en el navegador: <http://127.0.0.1:8000/>
 - Git y GitHub
 
 ---
-
-## 8. Autor(es)
-
-- _Tu nombre_ — Tercero de Informática
